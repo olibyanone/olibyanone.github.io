@@ -68,7 +68,10 @@
 
   /* hero */
   .hero { padding: 44px 0 64px; }
-  .hero-in { display: grid; grid-template-columns: 1.1fr 1fr; gap: 44px; align-items: center; }
+  .hero-in { display: grid; grid-template-columns: 1.1fr 1fr; grid-template-areas: "head img" "body img"; column-gap: 44px; align-items: start; }
+  .hero-head { grid-area: head; }
+  .hero-body { grid-area: body; }
+  .hero-in > .hero-img { grid-area: img; align-self: center; }
   .hero h1 { font-size: clamp(24px, 3.6vw, 36px); color: var(--ink); margin-bottom: 22px; font-weight: 500; }
   .hero h1 .key { color: var(--brown-deep); font-weight: 700; font-size: 1.18em; white-space: nowrap; }
   .hero .lead { color: var(--ink-soft); margin-bottom: 14px; font-size: 15.5px; }
@@ -168,6 +171,8 @@
     .logo small { display: none; }
     .hero { padding: 22px 0 52px; }
     .hero-in, .profile, .info, .courses { grid-template-columns: 1fr; gap: 26px; }
+    .hero-in { grid-template-areas: "head" "img" "body"; gap: 18px; }
+    .hero-head h1 { margin-bottom: 0; }
     .hero h1 { font-size: 23px; margin-bottom: 16px; }
     .hero-img { aspect-ratio: 4 / 3; }
     section { padding: 56px 0; }
@@ -215,8 +220,11 @@
 
   <div class="hero">
     <div class="wrap hero-in">
-      <div>
+      <div class="hero-head">
         <h1><span class="key">妊娠初期から臨月まで。</span><br>そして、出産後も。<br>変わりゆく女性の身体に、<br><span class="key">現役助産師</span>の手を。</h1>
+      </div>
+      <img class="hero-img" src="images/m-massage.jpg" width="914" height="609" alt="横向きの楽な姿勢で受けるマタニティマッサージの様子">
+      <div class="hero-body">
         <p class="lead">妊娠中の腰や背中のつらさ、脚のむくみ。<br>産後の授乳や抱っこでこわばる首や肩、腕の疲れ。</p>
         <p class="lead">oli by anoneは、沖縄県那覇市長田にある、現役助産師で二児の母でもあるセラピストが施術を担当する、女性のためのプライベートサロンです。</p>
         <p class="lead">妊娠週数や産後の身体の回復状態、その日の体調を伺いながら、お一人おひとりに合わせた姿勢と施術で丁寧にケアします。</p>
@@ -231,7 +239,7 @@
           <a href="https://www.threads.com/@oli_anone" class="btn ghost" target="_blank" rel="noopener">Threads</a>
         </div>
       </div>
-      <img class="hero-img" src="images/pregnant.jpg" width="746" height="757" alt="お腹に手を添える妊娠中の女性" style="object-position:center 35%">
+      
     </div>
   </div>
 
@@ -239,7 +247,7 @@
   <section id="maternity" class="alt">
     <div class="wrap">
       <div class="sec-title"><span>MATERNITY</span><h2>マタニティマッサージ</h2></div>
-      <img class="sec-img" src="images/m-massage.jpg" width="914" height="609" loading="lazy" alt="横向きの楽な姿勢で受けるマタニティマッサージの様子">
+      <img class="sec-img" src="images/pregnant.jpg" width="746" height="757" loading="lazy" alt="お腹に手を添える妊娠中の女性" style="object-position:center 30%">
       <div class="narrow">
         <h3 class="block-title">妊娠中、こんなお悩みはありませんか？</h3>
         <div class="worries">
